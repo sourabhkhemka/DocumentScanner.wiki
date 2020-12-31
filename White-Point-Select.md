@@ -1,1 +1,1 @@
-white point
+white
