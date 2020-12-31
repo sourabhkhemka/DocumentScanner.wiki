@@ -3,4 +3,4 @@
     * [Introduction](https://github.com/sourabhkhemka/DocumentScanner/wiki/Scan:-Introduction)
     * [blackPoint](https://github.com/sourabhkhemka/DocumentScanner/wiki/Black-Point-Select)
     * [whitePoint](https://github.com/sourabhkhemka/DocumentScanner/wiki/White-Point-Select)
-    * [blackAndWhite](https://github.com/sourabhkhemka/DocumentScanner/wiki/Black-&-White-Effect)
+    * [SMODE: blackAndWhite](https://github.com/sourabhkhemka/DocumentScanner/wiki/Black-&-White-Effect)
