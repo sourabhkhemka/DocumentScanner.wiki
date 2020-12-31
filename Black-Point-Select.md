@@ -18,7 +18,7 @@ Java implementation of the operation **(image - blackPoint)** is acheived using,
 ```
 Core.subtract(processedImg, new Scalar(blackPoint, blackPoint, blackPoint), processedImg);
 ```
-> blackPoint value is subtracted from each pixel of all the three RGB channels of input image **processedImg** and the resultant image is stored in the destination same as src i-e **processedImg**
+> blackPoint value is subtracted from each pixel of all the three RGB channels of input image object **processedImg** and the resultant image is stored in the destination same as src i-e **processedImg**
 
 **ProcessedImg** now needs to be multiplied by **(255)/(255 - blackPoint)**. This operation is acheived as follows,
 ```
