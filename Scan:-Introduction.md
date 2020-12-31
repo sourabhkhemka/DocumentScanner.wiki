@@ -48,7 +48,7 @@ float tmp = (255.0f) / (255.0f - blackPoint);
 
 Core.multiply(processedImg, new Scalar(tmp, tmp, tmp), processedImg);
 ```
-In Java we don't require `THRESH_TOZERO` type thresholding operation as images in Java are stored as `Mat` objects and operations on these images performed using `Core.subtract` `Core.multiply` are of saturation type _i-e_ any value which tries to become negative saturates to zero and values trying to get above 255 saturate to 255.
+In Java we don't require `THRESH_TOZERO` type thresholding operation as images in Java are stored as `Mat` objects and operations on these images performed using `Core.subtract` `Core.multiply` are of saturation type _i-e_ any value which tries to become negative saturates to zero and values trying to get above 255 saturate to 255 (numpy arithmetics in Python are modulo based).
 
 ### White-Point
 
