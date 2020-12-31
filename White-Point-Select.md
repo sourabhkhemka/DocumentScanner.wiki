@@ -1,1 +1,1 @@
-white
+White point selection works by changing all pixel values above the integer value `whitePoint` to `255` and then mapping the rest of pixels which are currently in range [0, whitePoint] to the range [0,255].
