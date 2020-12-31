@@ -16,7 +16,8 @@ List <Mat> lab = new ArrayList<>();
 Mat subA = new Mat();
 Mat subB = new Mat();
 
-/*processedImg is the image obtained from RMODE*/
+/* processedImg is the image obtained from RMODE */
+
 Imgproc.cvtColor(processedImg, processedImg, Imgproc.COLOR_BGR2Lab);
 Core.split(processedImg, lab);
 
