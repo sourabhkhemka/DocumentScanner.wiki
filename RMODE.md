@@ -35,3 +35,14 @@ Mat scannedImg = scanner.scanImage(Scan.ScanMode.RMODE);
 ```
 
 `kernelSize` (see above code snipet) is discussed in High Pass Filter.
+
+
+Example of RMODE:
+
+**Input image :**
+[[https://github.com/sourabhkhemka/DocumentScanner/blob/main/wiki_images/INPUT.jpg]]
+
+**Output image :*
+[[https://github.com/sourabhkhemka/DocumentScanner/blob/main/wiki_images/RMODE.jpg]]
+
+
