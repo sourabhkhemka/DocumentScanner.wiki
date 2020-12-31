@@ -15,4 +15,4 @@ Now, in the next step we have to map the pixel values. When coding on Python, we
 
 Whereas, in Java we don't require any such type conversions as arithmetics provided by OpenCV Core are saturation based i-e any value exceeding 255 saturates to 255.
 
-> Desired map operation is implemented the same way as discussed in [blackPoint](https://github.com/sourabhkhemka/DocumentScanner/wiki/Black-Point-Select) page
+> Desired map operation is implemented the same way as discussed in [blackPoint](https://github.com/sourabhkhemka/DocumentScanner/wiki/Black-Point-Select) page hence completing the white point selection operation successfully !
