@@ -1,4 +1,4 @@
-As discussed in introduction, Black point selection in Python requires some type conversion and thresholding operations apart from the `map` function. In Java, we don't need to do any such add-on operations and simply implement the mapping using Core methods.
+As discussed in [introduction](https://github.com/sourabhkhemka/DocumentScanner/wiki/Scan:-Introduction), Black point selection in Python requires some type conversion and thresholding operations apart from the `map` function. In Java, we don't need to do any such add-on operations and simply implement the mapping using Core methods.
 
 To map variable `x` which's in the range [in_min, in_max] to the range [out_min, out_max] we need to perform simple arithmetic ops. 
 ```
