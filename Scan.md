@@ -9,4 +9,10 @@ RScan provides three different scan modes,
 
 > **RMODE** uses black point select followed by white point select to ouput scanned documents. RMODE acheives the famous magic color effect
 
-> **SMODE** outputs black & white scanned image. Basically it binarizes the scanned image by processing it in LAB color space
+> **SMODE** outputs black & white scanned image. SMODE uses LAB color space to sort of binarize the scanned image as the output image from SMODE primarily contains pixels of value 0 & 255 only
+
+First lets get an intution about white-point and black-point select operations which seem to be the backbone of whole project. After that I will write in brief about the high pass filter followed by detailed explanation on how these processing techniques are implemented using OpenCV.
+
+### Black-Point
+
+### White-Point
