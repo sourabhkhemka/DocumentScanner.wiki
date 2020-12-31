@@ -1,6 +1,6 @@
 RMODE which gives the famous "magic color" effect is achieved using black point selection followed-by white point selection.
 
-Now, to obtain an awesome black & white scanned image we will perform some **processing stuffs on the image outputed by the RMODE** after converting it to **LAB color space** (mind that I'm not talking about talking about simply changing scanned image obtained from RMODE into grayscale mode ! its something much better !). I have named this mode as **SMODE**.
+Now, to obtain an awesome black & white scanned image we will perform some **processing stuffs on image outputed by the RMODE** after converting it to **LAB color space** (mind that I'm not talking about talking about simply changing scanned image obtained from RMODE into grayscale mode ! its something much better !). I have named this mode as **SMODE**.
 
 Firstly, we will convert the RGB image LAB using `cv2.cvtColor` in Python & `Imgproc.cvtColor` in Java.
 
