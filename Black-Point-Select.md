@@ -1,6 +1,6 @@
 As discussed in [introduction](https://github.com/sourabhkhemka/DocumentScanner/wiki/Scan:-Introduction), Black point selection in Python requires some type conversion and thresholding operations apart from the `map` function. In Java, we don't need to do any such add-on operations and simply implement the mapping using Core methods.
 
-To map variable `x` which's in the range [in_min, in_max] to the range [out_min, out_max] we need to perform simple arithmetic ops. 
+To map variable `x` which's in the range [in_min, in_max] to the range [out_min, out_max] we need to perform following maths,
 ```
 x = (x - in_min) * (out_max - out_min) / (in_max - in_min) + out_min
 ```
@@ -12,6 +12,7 @@ image = (image - blackPoint) * (255)/(255 - blackPoint)
 
 ***
 
+**mapping image pixel values in Java**
 
 Java implementation of the operation **(image - blackPoint)** is acheived using,
 ```
