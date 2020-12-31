@@ -12,7 +12,7 @@ image = (image - blackPoint) * (255)/(255 - blackPoint)
 
 ***
 
-**mapping image pixel values in Java**
+**Mapping image pixel values in Java using above pseudo code:**
 
 Java implementation of the operation **(image - blackPoint)** is acheived using,
 ```
