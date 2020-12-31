@@ -42,7 +42,7 @@ Mat scannedImg = scanner.scanImage(Scan.ScanMode.RMODE);
 **Input image :**
 [[https://github.com/sourabhkhemka/DocumentScanner/blob/main/wiki_images/INPUT.jpg]]
 
-**Output image :*
+**Output image :**
 [[https://github.com/sourabhkhemka/DocumentScanner/blob/main/wiki_images/RMODE.jpg]]
 
 
