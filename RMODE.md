@@ -20,12 +20,16 @@ The **third** and the last line before `break;` calls the `whitePointSelect` met
 Hence, the RMode is performed successfully and we have the ouput image that looks like a scanned document ! 😁😁
 
 **NOTE**
-> Methods `blackPointSelect` & `whitePointSelect` require integer values for **blackPoint** and **whitePoint** in order to implement the processing. As per my code, inside the main method we have to first create an object of the Scan class from scan package. blackPoint & whitePoint values are provided as arguments while creating this object and to implement the desired mode of processing on input image we simply have to call the method scanImage from Scan class of the scan package.
+> Methods `blackPointSelect` & `whitePointSelect` require integer values for **blackPoint** and **whitePoint** in order to implement the processing. As per my code, inside the main method we have to first create an object of the Scan class from scan package, named as `scanner`. blackPoint & whitePoint values are provided as arguments while creating this object and to implement the desired mode of processing on input image we simply have to call the method scanImage.
 
 Following code snipet from my main method will make it clear,
 ```
+/* read the input image and store it as Mat object */
 Mat image = Imgcodecs.imread("C:/Users/Sourabh Khemka/Desktop/RScan/ML/dataset/data_img_271.jpg");
 
+/* Create an object of Scan class. Also provide image, kernel size, blackPoint & whitePoint as input */
 Scan scanner = new Scan(image, 14, 50, 160);
+
+/* call the scanImage method. Provide the desired mode of operation as argument to the method */
 Mat scannedImg = scanner.scanImage(Scan.ScanMode.RMODE);
 ```
