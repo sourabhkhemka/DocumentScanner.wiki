@@ -4,7 +4,7 @@ When an image is passed through a high pass filter; sentences, characters, numbe
 
 Using high pass filter subsequently followed by white point selection & black point selection, outputs very soothing scanned images of documents and I have named this scanning technique as the **GCMODE** (_"GC" here in the "GCMODE" has no technical significance_)
 
-**High Pass Filter can be designed with help of low pass filter (LPF) functions (eg: average filter, Gaussian filter) of OpenCV**. Subtracting output a of low pass filter from the input image itself, gives its high pass filtered (HPF) image as the final output. Following representation makes the things clear,
+**High Pass Filter can be designed with help of low pass filter (LPF) functions (eg: average filter, Gaussian filter) of OpenCV**. Subtracting output of a low pass filter from the input image itself, gives high pass filtered (HPF) image as the final output. Following representation makes the things clear,
 > HPF(img) = img - LPF(img)
 
 Now, I'll be talking about how to actually implemented the HPF in Python as well as in Java. Even though the implementation of HPF in both languages are based on same fundamentals, things might appear to be a bit different.
@@ -27,5 +27,7 @@ Luckily I came across the perfect Stackoverflow question to help myself out with
 
 In the link given above, Jason Mayo's [answer](https://stackoverflow.com/a/64302373/9112578) shows us one of the ways to implement HPF on Python. I have implemented the exact same thing on Java and the only difference is OpenCV-Java is based on `Mat` whereas in Python it uses `numpy`
 
-**Example of high pass filter :**
-The same Stackoverflow [link](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv)has a perfect example of how the HPF's output will look like.
+
+**EXAMPLE of high pass filter :**
+
+The same Stackoverflow [link](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv) has a perfect example of how the HPF's output will look like.
