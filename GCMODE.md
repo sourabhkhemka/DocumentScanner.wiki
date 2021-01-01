@@ -2,7 +2,9 @@ Very often we scan documents like purchase invoice, class notes, books, office d
 
 When an image is passed through a high pass filter; sentences, characters, numbers, diagrams printed on the sheet of paper pass through the filter whereas low frequency contents like shadow, color of the sheet of paper, etc are filtered out. Long story short, high pass filters allows features of the images that have well defined boundaries to pass through it. 
 
-Using high pass filter subsequently followed by white point selection & black point selection, outputs very soothing scanned images of documents and I have named this scanning technique as the **GCMODE** (_"GC" here in the "GCMODE" has no technical significance_)
+Using high pass filter subsequently followed by white point selection & black point selection, outputs very soothing scanned images of documents and I have named this scanning technique as the **GCMODE** (_"GC" here in the "GCMODE" has no technical significance_). Firstly, I'll be talking about how to implement a high pass filter using OpenCV and then on how the GCMODE works.
+
+## High Pass Filter
 
 **High Pass Filter can be designed with help of low pass filter (LPF) functions (eg: average filter, Gaussian filter) of OpenCV**. Subtracting output of a low pass filter from the input image itself, gives high pass filtered (HPF) image as the final output. Following representation makes the things clear,
 > HPF(img) = img - LPF(img)
@@ -31,3 +33,6 @@ In the link given above, Jason Mayo's [answer](https://stackoverflow.com/a/64302
 **EXAMPLE of high pass filter :**
 
 The same Stackoverflow [link](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv) has a perfect example of how the HPF's output will look like.
+
+
+## The GCMODE
