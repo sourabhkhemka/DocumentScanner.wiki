@@ -22,3 +22,7 @@ img = img + 127
 Using lower kernel size gives high pass filter with higher cutoff frequency _i-e_ very small kernels like (3,3) will only allow very high frequency features like very sharp boundaries to pass through the high pass filter whereas a using a (101,101) kernel will allow almost the complete image to pass through.
 
 ### Java
+
+Luckily I came across the perfect Stackoverflow question to help myself out with high pass filters for images. [This post](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv) has pretty much everything that one needs to implement the HPF. 
+
+In the link given above, Jason Mayo's [answer](https://stackoverflow.com/a/64302373/9112578) shows us one of the ways to implement HPF on Python. I have implemented the exact same thing on Java and the only difference is OpenCV-Java is based on `Mat` whereas in Python it uses `numpy`
