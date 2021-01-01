@@ -1,6 +1,6 @@
 Very often we scan documents like purchase invoice, class notes, books, office documents etc. and such documents account for the majority of scanning we do. Such documents mostly contain characters, alphabets, numbers, diagrams (printed or hand-written) and less often they contain pictures.
 
-When an image is passed through a high pass filter; sentences, characters, numbers, diagrams printed on the sheet of paper pass through the filter whereas low frequency contents like shadow, color of the sheet of paper, etc are filtered out. Long story short, high pass filters allows features of the images that have well defined boundaries to pass through it. 
+When a document's image is passed through a high pass filter; sentences, characters, numbers, diagrams printed on the sheet of paper pass through the filter whereas low frequency contents like shadow, color of the sheet of paper, etc are filtered out. Long story short, high pass filters allows features of the images that have well defined boundaries to pass through it. 
 
 Using high pass filter subsequently followed by white point selection & black point selection, outputs very soothing scanned images of documents and I have named this scanning technique as the **GCMODE** (_"GC" here in the "GCMODE" has no technical significance_). Firstly, I'll be talking about how to implement a high pass filter using OpenCV and then on how the GCMODE works.
 
