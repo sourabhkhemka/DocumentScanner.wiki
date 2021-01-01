@@ -13,9 +13,12 @@ Now, I'll be talking about how to actually implemented the HPF in Python as well
 
 Luckily I came across the perfect Stackoverflow question to help myself out with high pass filters for images. [This question](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv) has pretty much everything that one needs to implement the HPF. In the given link, the question itself discusses the code to implement HPF and Python code in this repo is also refered from things written in the question only.
 ```
+# HIGH PASS FILTER 
 blur = cv.GaussianBlur(img, (21,21), 0)
 
 img = img - blur
 img = img + 127
 ```
 Using lower kernel size gives high pass filter with higher cutoff frequency _i-e_ very small kernels like (3,3) will only allow very high frequency features like very sharp boundaries to pass through the high pass filter whereas a using a (101,101) kernel will allow almost the complete image to pass through.
+
+### Java
