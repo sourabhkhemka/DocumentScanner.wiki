@@ -1,4 +1,4 @@
-Very often we scan documents like purchase invoice, class notes, books, office documents etc. and such documents account for the majority of scanning we do. Such documents mostly contain characters, alphabets, numbers, diagrams (printed or hand-written) and less often they contain images.
+Very often we scan documents like purchase invoice, class notes, books, office documents etc. and such documents account for the majority of scanning we do. Such documents mostly contain characters, alphabets, numbers, diagrams (printed or hand-written) and less often they contain pictures.
 
 When an image is passed through a high pass filter; sentences, characters, numbers, diagrams printed on the sheet of paper pass through the filter whereas low frequency contents like shadow, color of the sheet of paper, etc are filtered out. Long story short, high pass filters allows features of the images that have well defined boundaries to pass through it. 
 
