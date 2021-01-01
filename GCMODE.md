@@ -36,3 +36,17 @@ The same Stackoverflow [link](https://stackoverflow.com/questions/50508452/imple
 
 
 ## The GCMODE
+
+GCMODE works in three steps,
+1. High Pass Filter
+2. White point selection
+3. Black point selection
+
+HPF requires kernel size as input to process the image accordingly. In Java, kernel size is provided as an argument in `scanner`'s constructor in the `main` method.
+```
+Scan scanner = new Scan(image, 51, 50, 160);
+```
+
+In the **next step**, white point selection is performed with **white point value as 127**.
+
+After white point, black point selection is performed. Value for the black point is provided as input to the constructor in main method.
