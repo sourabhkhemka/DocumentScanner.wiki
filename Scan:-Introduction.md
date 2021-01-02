@@ -5,11 +5,11 @@ RScan provides three different scan modes,
 * RMODE
 * SMODE
 
-> **GCMODE** uses high pass filter (hpf) followed by setting white point & black point. This mode is best suited to scan documents that don't contain pictures. HPF ensures that output image only contains the information written on the document and it eliminates most of the background color like color of the sheet of paper as well as noise such as shadow is also taken care of to a great extent. **GCMODE also filters out shadows in the image i-e outputs scanned docs with less or no shadow**
+> **GCMODE** uses high pass filter (hpf) followed by setting white point & black point. This mode is best suited to scan documents that don't contain pictures. HPF ensures that output image only contains the information written on the document and it eliminates most of the background color like color of the sheet of paper as well as noise such as shadow is also taken care of to a great extent. **GCMODE outputs scanned docs with less or no shadow**
 
 > **RMODE** sets black point followed by setting white point to ouput scanned documents. RMODE acheives the famous magic color effect
 
-> **SMODE** outputs black & white scanned image. SMODE uses LAB color space to sort of binarize the scanned image as the output image from SMODE primarily contains pixels of value 0 & 255 only
+> **SMODE** outputs black & white scanned image. SMODE uses some processing in LAB color space to generate superb black & white scanned documents
 
 First lets get an intution about white-point and black-point operations which seem to be the backbone of whole project. After that I will write in brief about the high pass filter followed by detailed explanation on how these processing techniques are implemented using OpenCV.
 
@@ -71,3 +71,38 @@ Above link gives the perfect intution about high pass filters using OpenCV on Py
 
 Upcoming sections will discuss these things in detail.
 
+**One final thing before we start detailed discussions in next sections !**
+
+I want to add code from the project's `main` method which will help the reader get a much better understanding of how to actually use the source codes to scan an input image.
+
+```
+public class Main {
+
+    public static void main(String[] args) {
+
+        System.loadLibrary(Core.NATIVE_LIBRARY_NAME);
+
+        /* read image */
+        Mat image = Imgcodecs.imread("C:/Users/Sourabh Khemka/Desktop/RScan/ML/dataset/data_img_008.jpg");
+
+        /* create an object of Crop class. */
+        Crop autoCrop = new Crop(image, 0.125f, 305);
+
+        /* "cropImage" method of the Crop class crops the image provided at the time of object construction */
+        Mat croppedImg = autoCrop.cropImage();
+
+        /* create an object of Scan class */
+        Scan scanner = new Scan(image, 51, 66, 160);
+
+        /* "scanImage" method of the Scan class takes the desired mode of operation as input i-e GCMODE/RMODE/SMODE 
+            and then uses a switch-case block to call the appropriate set of functions. */
+        Mat scannedImg = scanner.scanImage(Scan.ScanMode.GCMODE);
+
+        /* write the ouput image as .jpg file */
+        Imgcodecs.imwrite("C:/Users/Sourabh Khemka/Desktop/RScan/ML/scanned.jpg", scannedImg);
+
+    }
+    
+}
+```
+Crop class and methods and algorithms assosiated with it will be discusses in newer versions of the documentation.
