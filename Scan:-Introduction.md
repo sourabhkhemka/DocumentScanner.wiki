@@ -105,4 +105,4 @@ public class Main {
     
 }
 ```
-Crop class and methods and algorithms assosiated with it will be discusses in newer versions of the documentation.
+**Crop class and methods and algorithms assosiated with it will be discusses in newer versions of the documentation.**
