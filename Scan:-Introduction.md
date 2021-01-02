@@ -5,7 +5,7 @@ RScan provides three different scan modes,
 * RMODE
 * SMODE
 
-> **GCMODE** uses high pass filter (hpf) followed by setting white point & black point. This mode is best suited to scan documents that don't contain images. HPF ensures that output image only contains the information written on the document and it eliminates most of the background color like color of the sheet of paper as well as noise such as shadow is also taken care of to a great extent. 
+> **GCMODE** uses high pass filter (hpf) followed by setting white point & black point. This mode is best suited to scan documents that don't contain pictures. HPF ensures that output image only contains the information written on the document and it eliminates most of the background color like color of the sheet of paper as well as noise such as shadow is also taken care of to a great extent. **GCMODE also filters out shadows in the image i-e outputs scanned docs with less or no shadow**
 
 > **RMODE** sets black point followed by setting white point to ouput scanned documents. RMODE acheives the famous magic color effect
 
