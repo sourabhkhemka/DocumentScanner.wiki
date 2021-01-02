@@ -5,4 +5,4 @@
     * [whitePoint](https://github.com/sourabhkhemka/DocumentScanner/wiki/White-Point-Select)
     * [RMODE: The Magic Color effect](https://github.com/sourabhkhemka/DocumentScanner/wiki/RMODE)
     * [SMODE: blackAndWhite](https://github.com/sourabhkhemka/DocumentScanner/wiki/SMODE:-Black-&-White)
-    * [GCMODE: The Magic of High Pass Filter](https://github.com/sourabhkhemka/DocumentScanner/wiki/GCMODE)
+    * [GCMODE: Magic of High Pass Filter](https://github.com/sourabhkhemka/DocumentScanner/wiki/GCMODE)
