@@ -62,7 +62,7 @@ public static void main(String[] args) {
 }
 ```
 
-Second argument of the Scan class' constructor is `kernelSize`. 
+Second argument of the Scan class' constructor is `kernelSize` requried for high pass filter. 
 ```
 Scan scanner = new Scan(image, 51, 50, 160);
 ```
