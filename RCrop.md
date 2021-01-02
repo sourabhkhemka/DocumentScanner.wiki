@@ -1,0 +1,1 @@
+Code to automatically crop the documents will be discussed in documentation's next edition.
