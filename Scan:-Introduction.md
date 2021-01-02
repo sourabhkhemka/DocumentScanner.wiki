@@ -13,6 +13,8 @@ RScan provides three different scan modes,
 
 First lets get an intution about white-point and black-point operations which seem to be the backbone of whole project. After that I will write in brief about the high pass filter followed by detailed explanation on how these processing techniques are implemented using OpenCV.
 
+> **Note before we start :** _This project offers the code to scan documents but it is not completely automated. User will have to provide values for `whitePoint`, `blackPoint` & `kernelSize` as input (kernelSize only for GCMODE). Selecting these values is not that tough once we get a proper feel of the algorithms but still we need to automate the selection of these values._
+
 ### Black-Point
 Selecting black-point of an image is defining a value such that any pixel having intensity less than the black-point should now be considered as black.
 
