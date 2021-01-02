@@ -44,7 +44,7 @@ GCMODE works in three steps,
 
 Hence, to process an image in GCMODE, we need to execute the above operations one after other. 
 
-To process an image in Java, we need to read the image in the `main` method and create an object of `Scan` class which takes the image as an input to its constructor along with kernelSize, black point & white point values. Scan class contains all the methods we have discussed to scan documents. Following is the code from the `main` method,
+**In Java**, we need to read the image in the `main` method and create an object of `Scan` class. The object for Scan class takes the image as an input to its constructor along with kernelSize, black point & white point values. Scan class contains all the methods we have discussed to scan documents. Following is the code from the `main` method,
 ```
 public static void main(String[] args) {
 
