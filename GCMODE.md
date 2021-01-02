@@ -42,11 +42,29 @@ GCMODE works in three steps,
 2. White point selection
 3. Black point selection
 
-HPF requires kernel size as input to process the image accordingly. In Java, kernel size is provided as an argument in `scanner`'s constructor in the `main` method.
+Hence, to process an image in GCMODE, we need to execute the above operations one after other. 
+
+To process an image in Java, we need to read the image in the `main` method and create an object of `Scan` class which takes the image as an input to its constructor along with kernelSize, black point & white point values. Scan class contains all the methods we have discussed to scan documents. Following is the code from the `main` method,
+```
+public static void main(String[] args) {
+
+    System.loadLibrary(Core.NATIVE_LIBRARY_NAME);
+
+    Mat image = Imgcodecs.imread("C:/Users/Sourabh Khemka/Desktop/RScan/ML/dataset/data_img_078.jpg");
+
+    Crop autoCrop = new Crop(image, 0.125f, 305);
+    Mat croppedImg = autoCrop.cropImage();
+
+    Scan scanner = new Scan(croppedImg, 51, 50, 160);
+    Mat scannedImg = scanner.scanImage(Scan.ScanMode.GCMODE);
+}
+```
+Last line in the above code snipet calls the `scanImage` method of Scan class which then processes the image in desired mode. `Crop` class helps to automatically crop the input image & will be discussed in following the sections.
+
+Second argument of the Scan class' constructor is `kernelSize`. 
 ```
 Scan scanner = new Scan(image, 51, 50, 160);
 ```
+Third argument is the black point value and the fourth argument is the white point value. White point value provided in the contructor has no significance in GCMODE as **GCMODE uses a fixed value of 127 for white point**.
 
-In the **next step**, white point selection is performed with **white point value as 127**.
-
-After white point, black point selection is performed. Value for the black point is provided as input to the constructor in main method.
+**Unlike the other two modes**, in GCMODE white point selection is performed before black point selection and value for white point is 127 whereas black point value needs to be provided as input to scan class' constructor.
