@@ -54,10 +54,7 @@ public static void main(String[] args) {
 
     Mat image = Imgcodecs.imread("C:/Users/Sourabh Khemka/Desktop/RScan/ML/dataset/data_img_078.jpg");
 
-    Crop autoCrop = new Crop(image, 0.125f, 305);
-    Mat croppedImg = autoCrop.cropImage();
-
-    Scan scanner = new Scan(croppedImg, 51, 50, 160);
+    Scan scanner = new Scan(image, 51, 50, 160);
     Mat scannedImg = scanner.scanImage(Scan.ScanMode.GCMODE);
 }
 ```
