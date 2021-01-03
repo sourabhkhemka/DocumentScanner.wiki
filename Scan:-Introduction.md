@@ -87,12 +87,6 @@ public class Main {
         /* read image */
         Mat image = Imgcodecs.imread("C:/Users/Sourabh Khemka/Desktop/RScan/ML/dataset/data_img_008.jpg");
 
-        /* create an object of Crop class. */
-        Crop autoCrop = new Crop(image, 0.125f, 305);
-
-        /* "cropImage" method of the Crop class crops the image provided at the time of object construction */
-        Mat croppedImg = autoCrop.cropImage();
-
         /* create an object of Scan class */
         Scan scanner = new Scan(image, 51, 66, 160);
 
@@ -107,4 +101,3 @@ public class Main {
     
 }
 ```
-**Crop class and methods and algorithms assosiated with it will be discusses in newer versions of the documentation.**
