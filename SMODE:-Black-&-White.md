@@ -2,13 +2,13 @@ RMODE which gives the famous "magic color" effect is achieved using black point 
 
 Now, to obtain an awesome black & white scanned image we will perform some **processing stuffs on image outputed by the RMODE** after converting it to **LAB color space** (mind that I'm not talking about talking about simply changing scanned image obtained from RMODE into grayscale mode ! its something much better !). I have named this mode as **SMODE**.
 
-Firstly, we will convert the RGB image LAB using `cv2.cvtColor` in Python & `Imgproc.cvtColor` in Java.
+Firstly, we will convert the output of RMODE from RGB to LAB using `cv2.cvtColor` in Python & `Imgproc.cvtColor` in Java.
 
-Now, split the three channels in LAB image using `cv2.split` in Python & `Core.split` in Java. In Java L, A & B channels are stored in an ArrayList whereas the three channels are stored in three different numpy arrays in Python.
+Now, split the three L,A & B channels of image using `cv2.split` in Python & `Core.split` in Java. In Java L, A & B channels are stored in an ArrayList whereas the three channels are stored in three different numpy arrays in Python.
 
 Now, subtract the **A** channel from **L** channel and store it in a new Mat object pointed by instance **subA** and also subtract the **B** channel from **L** channel and store it in **subB**. 
 
-The two instances subA & subB are added and stored back in the instance processedImg.
+The two instances subA & subB are added and stored back in the instance processedImg. SMODE implementation successful !
 
 ***Following lines of code implement these operations:***
 ```
@@ -29,7 +29,7 @@ Core.add(subA, subB, processedImg);
 
 **Note** that subA & subB are of type **CvType.CV_8UC1** _i-e_ they are single channel images just like a grayscale image and when these two are added together and stored back in processedImg, processedImg also now becomes a single channel image of type CvType.CV_8UC1. Hence, the output image of SMODE is a grayscale image (yet it looks more like a binarized image).
 
-Example of SMODE:
+### Example of SMODE:
 
 **Input image :**
 
