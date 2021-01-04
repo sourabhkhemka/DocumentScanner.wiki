@@ -11,7 +11,7 @@ case RMODE:
     break;
 ```
 
-**First** of the three lines in RMODE simply copies the input image into another Mat object denoted by processedImg which is a global instance variable aslo used by the methods implementing RMode. **As of now, we can ignore it** as it has nothing to do with understanding RMode's a;gorithm, it is simply there for the sake of implementation.
+**First** of the three lines in RMODE simply copies the input image into another Mat object denoted by processedImg which is a global instance variable also used by the methods implementing RMode. **As of now, we can ignore it** as it has nothing to do with understanding RMode's a;gorithm, it is simply there for the sake of implementation.
 
 **Next** line calls `blackPointSelect` method. This method performs black point selection on the image pointed by processedImg.
 
@@ -20,7 +20,9 @@ The **third** and the last line before `break;` calls the `whitePointSelect` met
 Hence, the RMode is performed successfully and we have the ouput image (`processedImg`) that looks like a scanned document ! 😁😁
 
 **NOTE**
-> Methods `blackPointSelect` & `whitePointSelect` require some integer values for **black Point** and **white Point** in order to implement the processing. As per my code; inside the main method we have to first create an object `scanner` of the Scan class. blackPoint & whitePoint values are provided as arguments to the constructor of `scanner` and to implement the desired mode of processing on input image we simply have to call the method scanImage.
+> Methods `blackPointSelect` & `whitePointSelect` require some integer values for **black Point** and **white Point** in order to implement the processing. As per my Java code; inside the main method we have to first create an object `scanner` of the Scan class. blackPoint & whitePoint values are provided as arguments to the constructor of `scanner` and to implement the desired mode of processing on input image we simply have to call the method scanImage. (refer code shown below)
+
+> In **Python** code, blackPoint & whitePoint values are defined in the main funtion before calling the functions whitePointSelect & blackPointSelect (refer source code)
 
 Following code snipet from my project's `main` method will make it clear,
 ```
