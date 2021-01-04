@@ -5,7 +5,7 @@ To map variable `x` which's in the range [in_min, in_max] to the range [out_min,
 x = (x - in_min) * (out_max - out_min) / (in_max - in_min) + out_min
 ```
 
-Hence, we can visualize the black point selection operation using follwing pseudo code (this pseudo code is almost the correct Python code !),
+Hence, we can perform the black point selection in Python using follwing line of code,
 ```
 image = (image - blackPoint) * (255)/(255 - blackPoint)
 ```
@@ -14,11 +14,11 @@ image = (image - blackPoint) * (255)/(255 - blackPoint)
 
 **Mapping image pixel values in Java using above pseudo code:**
 
-Java implementation of the operation **(image - blackPoint)** is acheived using,
+Java implementation of map method will be done in steps. First we **subtract blackPoint Scalar value from the image** using, 
 ```
 Core.subtract(processedImg, new Scalar(blackPoint, blackPoint, blackPoint), processedImg);
 ```
-> blackPoint value is subtracted from each pixel of all the three RGB channels of input image object **processedImg** and the resultant image is stored in the destination same as src i-e **processedImg**
+> In above step, blackPoint value is subtracted from each pixel of all the three RGB channels of **processedImg** and the resultant image is stored in the destination same as src i-e **processedImg**
 
 **ProcessedImg** now needs to be multiplied by **(255)/(255 - blackPoint)**. This operation is acheived as follows,
 ```
