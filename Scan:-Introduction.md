@@ -5,7 +5,7 @@ RScan provides three different scan modes,
 * RMODE
 * SMODE
 
-> **GCMODE** uses high pass filter (hpf) followed by setting white point & black point. This mode is best suited to scan documents that don't contain pictures. HPF ensures that output image only contains the information written on the document and it eliminates most of the background color like color of the sheet of paper as well as noise such as shadow is also taken care of to a great extent. **GCMODE outputs scanned docs with less or no shadow**
+> **GCMODE** uses high pass filter (hpf) followed by setting white point & black point. This mode is best suited to scan documents that don't contain pictures. HPF ensures that output image only contains the information written on the document and it eliminates most of the background like color of the sheet of paper as well as noise such as shadow to a great extent. **PS: GCMODE outputs scanned docs with less or no shadow**
 
 > **RMODE** sets black point followed by setting white point to ouput scanned documents. RMODE acheives the famous magic color effect
 
@@ -13,7 +13,7 @@ RScan provides three different scan modes,
 
 First lets get an intution about white-point and black-point operations which seem to be the backbone of whole project. After that I will write in brief about the high pass filter followed by detailed explanation on how these processing techniques are implemented using OpenCV.
 
-> **Note before we start :** _This project offers the code to scan documents but it is not completely automated. User will have to provide values for `whitePoint`, `blackPoint` & `kernelSize` as input (kernelSize only for GCMODE). Selecting these values is not that tough once we get a proper feel of the algorithms but still we need to automate the selection of these values._
+> **Note before we start :** _This project offers the code to scan documents but it is not completely automated. User will have to provide values for `whitePoint`, `blackPoint` & `kernelSize` as input (kernelSize only for GCMODE). Selecting these values is not that tough once we get a proper feel of the algorithms but still we need to automate the selection of these values in newer versions of the project._
 
 ### Black-Point
 Selecting black-point of an image is defining a value such that any pixel having intensity less than the black-point should now be considered as black.
@@ -35,7 +35,7 @@ def map(x, in_min, in_max, out_min, out_max):
 
 First we need to use `img = img.astype('int32')` to convert image's numpy array to 'int32' type before using the map function `map(img, blackPoint, 255, 0, 255)`.
 
-Pixel values in range [blackPoint, 255] are now changed to the range [0, 255] and pixels below blackPoint now have some negative value. 
+After using the `map` function, pixel values in range [blackPoint, 255] are now changed to the range [0, 255] and pixels below blackPoint have some negative value. 
 
 Now we need to use the following thresholding operation in order to convert all negative values to zero
 `ret, img = cv2.threshold(img, 0, 255, cv2.THRESH_TOZERO)`
@@ -65,7 +65,7 @@ This operation is acheived using `THRESH_TRUNC` type thresholding & `map` functi
 
 ### High Pass Filter
 
-High Pass Filter allows edges in the image to pass through it hence when a document image is passed through it, features such as hand written or types characters, boundaries of drawings, etc are available in the output image whereas low frequency contents such as shadow, color of the sheet of paper are lost. HPF has shown some very good results in scanning documents that don't contain images, for eg: image of handwritten class notes. 
+High Pass Filter allows edges in the image to pass through it hence when a document image is passed through it, features such as hand written or types characters, boundaries of drawings, etc are available in the output image whereas low frequency contents such as shadow, color of the sheet of paper are lost. HPF has shown some very good results in scanning documents that don't contain pictures, for eg: image of handwritten class notes. 
 
 I have referenced implementation of the HPF from [this question](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv) on Stackoverflow.
 
