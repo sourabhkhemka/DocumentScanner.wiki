@@ -15,13 +15,15 @@ My system has:
 * Java jdk 11.0.8 with OpenCV 3.4.4
 
 ## Overview
-Document scanning performs two major tasks, auto-crop of documents and processing the cropped images to make them look like scanned documents. Currently the repository contains the code to scan documents and the code to auto-crop documents will be uploaded in near future.
+Document scanning performs two major tasks, auto-crop of documents and processing the cropped images to make them look like scanned documents. Currently the repository only contains code to scan documents. Code to auto-crop documents will be uploaded in near future.
 
-I have used Photoshop to figure out the combination of editing techniques required to achieve the scan effect. In Photoshop the scanning effect can be acheived using the operations, **"set white point"** & **"set black point"** provided by "Levels" feature. Combination of these two operations result in the scan effect often regarded as "magic color" in various mobile apps. Apart from this,**High Pass Filter** can be used along with above two operations to achieve some exciting results. Scanning of documents in the "Black & White" mode is achieved by processing the image in **LAB color space** using OpenCV.
+I have used Photoshop to figure out editing techniques required to achieve the scan effect. In Photoshop the scanning effect can be acheived using the operations, **"set white point"** & **"set black point"** provided by "Levels" feature. Combination of these two operations result in the scan effect often regarded as "magic color" in various mobile apps. Apart from this, **High Pass Filter** can be used along with above two operations to achieve some exciting results like shadow removal. Scanning of documents in the "Black & White" mode is achieved by processing the image in **LAB color space** using OpenCV.
 
 **In Java**, the project has a "Scan" class which contains various methods to implement the processing techniques. 
 
-**In Python**, I haven't structred the project using OOPs but its still easily understandable. I have tried my best to provide a well commented code for both Python and Java. Most of the image processing fraternity use Python and so do I, the only reason for which I coded it on Java too was to make it compatible on Android without loosing much on processing speed.
+**In Python**, a single .py file contains the various functions to scan documents.
+
+I have tried my best to provide a well commented code along with [wiki](https://github.com/sourabhkhemka/DocumentScanner/wiki) for both Python and Java. Most of the image processing fraternity use Python and so do I, the only reason for which I coded it on Java too was to make it compatible on Android without loosing much on processing speed.
 
 
 
