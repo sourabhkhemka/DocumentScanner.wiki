@@ -66,3 +66,13 @@ Scan scanner = new Scan(image, 51, 50, 160);
 Third argument is the black point value and the fourth argument is the white point value. White point value provided in the contructor has no significance in GCMODE as **GCMODE uses a fixed value of 127 for white point**.
 
 **Unlike the other two modes**, in GCMODE white point selection is performed before black point selection and value for white point is 127 whereas black point value needs to be provided by user while creating Scan's object
+
+**EXAMPLE OF GCMODE :**
+
+**Input image:**
+[[https://github.com/sourabhkhemka/DocumentScanner/blob/main/wiki_images/INPUT_GC.jpg]]
+
+**Output image:**
+[[https://github.com/sourabhkhemka/DocumentScanner/blob/main/wiki_images/GCMODE.jpg]]
+
+
