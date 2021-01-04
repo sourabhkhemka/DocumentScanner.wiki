@@ -19,6 +19,8 @@ Document scanning performs two major tasks, auto-crop of documents and processin
 
 I have used Photoshop to figure out editing techniques required to achieve the scan effect. In Photoshop the scanning effect can be acheived using the operations, **"set white point"** & **"set black point"** provided by "Levels" feature. Combination of these two operations result in the scan effect often regarded as "magic color" in various mobile apps. Apart from this, **High Pass Filter** can be used along with above two operations to achieve some exciting results like shadow removal. Scanning of documents in the "Black & White" mode is achieved by processing the image in **LAB color space** using OpenCV.
 
+***I'll suggest to use Adobe Photoshop to apply the scanning techniques discussed ahead so as to get a good escence of the project. Doing so will also help you get an idea about selecting values for blackPoint, whitePoint & kernelSize prameters(to be discussed) manually.*** Get a trial version of Photoshop if you don't have it.
+
 **In Java**, the project has a "Scan" class which contains various methods to implement the processing techniques. 
 
 **In Python**, a single .py file contains the various functions to scan documents.
