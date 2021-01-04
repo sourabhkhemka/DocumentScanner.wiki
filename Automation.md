@@ -1,3 +1,3 @@
 We need to devsise an approach so that **kernelSize**, **blackPoint** and **whitePoint** values are selected automatically.
 
-While working in the project, I felt that statistical data like an image's **mean**, **median**, **standard deviation**, etc along with AI might help us in achieving this.
+While working in the project, I felt that using statistical data like an image's **mean**, **median**, **standard deviation**, etc in some Machine Learning model might help us in achieving this and so I tried several regression models with mean, median & std. dev. of around 300 images but failed to achieve any convincing result.
