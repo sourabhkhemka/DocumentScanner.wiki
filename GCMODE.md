@@ -9,18 +9,12 @@ Using high pass filter subsequently followed by white point selection & black po
 **High Pass Filter can be designed with help of low pass filter (LPF) functions (eg: average filter, Gaussian filter) of OpenCV**. Subtracting output of a low pass filter from the input image itself, gives high pass filtered (HPF) image as the final output. Following representation makes the things clear,
 > HPF(img) = img - LPF(img)
 
-Now, I'll be talking about how to actually implemented the HPF in Python as well as in Java. Even though the implementation of HPF in both languages are based on the same fundamentals, codes in this repo for the two languages might appear to be a bit different.
+Now, I'll be talking about how to actually implemented the HPF in Python as well as in Java. Implementation of HPF in both languages are based on the same fundamentals.
 
 ### Python
 
-Luckily I came across the perfect Stackoverflow question to help myself out with high pass filters for images. [This question](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv) has pretty much everything that one needs to implement the HPF. In the given link, the question itself discusses the code to implement a HPF and the Python code in this repo is refered from things written in the question only.
-```
-# HIGH PASS FILTER 
-blur = cv.GaussianBlur(img, (21,21), 0)
+Luckily I came across the perfect Stackoverflow question to help myself out with high pass filters for images. [This question](https://stackoverflow.com/questions/50508452/implementing-photoshop-high-pass-filter-hpf-in-opencv) has pretty much everything that one needs to implement the HPF. I have used the code provided in Jason Mayo's [answer](https://stackoverflow.com/a/64302373/9112578) to implement the HPF.
 
-img = img - blur
-img = img + 127
-```
 Using lower kernel size gives high pass filter with higher cutoff frequency _i-e_ very small kernels like (3,3) will only allow very high frequency features like very sharp boundaries to pass through the high pass filter whereas a using a (101,101) kernel will allow almost the complete image to pass through.
 
 ### Java
@@ -59,7 +53,7 @@ public static void main(String[] args) {
 }
 ```
 
-Second argument of the Scan class' constructor is `kernelSize` requried for high pass filter. 
+Second argument of the Scan class' constructor is `kernelSize` requried for high pass filter (see the code below)
 ```
 Scan scanner = new Scan(image, 51, 50, 160);
 ```
@@ -67,7 +61,7 @@ Third argument is the black point value and the fourth argument is the white poi
 
 **Unlike the other two modes**, in GCMODE white point selection is performed before black point selection and value for white point is 127 whereas black point value needs to be provided by user while creating Scan's object
 
-**EXAMPLE OF GCMODE :**
+### EXAMPLE OF GCMODE :
 
 **Input image:**
 [[https://github.com/sourabhkhemka/DocumentScanner/blob/main/wiki_images/INPUT_GC.jpg]]
